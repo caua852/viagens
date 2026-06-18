@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>EcoPasso🌲</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">EcoPasso 🌲</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#sobre">Quem Somos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#destinos">Destinos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#galeria">Destaques</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container shadow-container">
+
+        <section class="hero shadow">
+            <div class="overlay">
+                <h1 class="titulo">Sua agência de ecoturismo e aventura para experiências inesquecíveis.</h1>
+                <a href="#destinos" class="btn btn-success btn-lg fw-bold px-4">Quero Aventurar</a>
+            </div>
+        </section>
+
+        <section id="sobre" class="py-4 text-center">
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <h2 class="fw-bold mb-3">Conectando Você à Natureza</h2>
+                    <p class="lead text-muted">Na EcoPasso, criamos roteiros exclusivos de mínimo impacto ambiental e
+                        máxima adrenalina. Nosso objetivo é tirar você da rotina urbana e proporcionar uma imersão real
+                        em florestas, montanhas e rios preservados com segurança total.</p>
+                </div>
+            </div>
+        </section>
+
+        <hr class="my-5">
+
+        <section id="destinos" class="py-2">
+            <h2 class="text-center fw-bold mb-4">Nossas Expedições</h2>
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img src="img/imported_9648567f-84ee-4ea9-b683-4ec89398f434.jpg" class="card-img-top" alt="Montanhismo">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold">Trilha das Alturas</h5>
+                            <p class="card-text text-muted flex-grow-1">Suba os picos mais altos e contemple o amanhecer
+                                acima das nuvens com guias profissionais.</p>
+                            <button class="btn btn-success mt-3" data-bs-toggle="modal"
+                                data-bs-target="#modalOrcamento">Saber Mais</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img src="img/download.jpg" class="card-img-top" alt="Cachoeiras">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold">Santuário das Águas</h5>
+                            <p class="card-text text-muted flex-grow-1">Explore complexos de cachoeiras selvagens e
+                                piscinas naturais de água cristalina.</p>
+                            <button class="btn btn-success mt-3" data-bs-toggle="modal"
+                                data-bs-target="#modalOrcamento">Saber Mais</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 border-0 shadow-sm">
+                        <img src="img/download (1).jpg" class="card-img-top" alt="Cavernas">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold">Ecopasso Subterrâneo</h5>
+                            <p class="card-text text-muted flex-grow-1">Aventure-se por grutas e cavernas milenares
+                                descobrindo os segredos do subsolo.</p>
+                            <button class="btn btn-success mt-3" data-bs-toggle="modal"
+                                data-bs-target="#modalOrcamento">Saber Mais</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="my-5">
+
+        <section id="galeria" class="py-2">
+            <h2 class="text-center fw-bold mb-4">Galeria de Aventuras</h2>
+            <div id="carrosselEco" class="carousel slide shadow rounded overflow-hidden" data-bs-ride="carousel">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carrosselEco" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#carrosselEco" data-bs-slide-to="1"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="img/images.jpg" class="d-block w-100 carousel-img"
+                            alt="Camping">
+                        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+                            <h5>Acampamento Selvagem</h5>
+                            <p>Vivencie noites inesquecíveis sob o céu estrelado nos melhores pontos ecológicos.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="img/canoagem.jpg" class="d-block w-100 carousel-img"
+                            alt="Canoagem">
+                        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+                            <h5>Canoagem em Rios Livres</h5>
+                            <p>Sinta a força das corredeiras em descidas emocionantes e seguras.</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carrosselEco" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carrosselEco" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                </button>
+            </div>
+        </section>
+
+        <hr class="my-5">
+
+        <section id="contato" class="py-2 mb-5">
+            <div class="row justify-content-center">
+                <div class="col-md-6 bg-white p-4 rounded shadow-sm">
+                    <h2 class="text-center fw-bold mb-4">Planeje sua Próxima Viagem</h2>
+                    <form>
+                        <div class="mb-3">
+                            <label for="nome" class="form-label">Nome Completo</label>
+                            <input type="text" class="form-control" id="nome" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">E-mail</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="mensagem" class="form-label">Qual aventura você procura?</label>
+                            <textarea class="form-control" id="mensagem" rows="3" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-dark w-100">Enviar Interesse</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <div class="modal fade" id="modalOrcamento" tabindex="-1" aria-labelledby="modalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-success text-white">
+                    <h5 class="modal-title fw-bold" id="modalLabel">Solicitar Orçamento Detalhado</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                        aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Obrigado pelo interesse no ecoturismo da <strong>EcoPasso</strong>!</p>
+                    <p>Nossos pacotes incluem guias credenciados, equipamentos de proteção homologados, seguro aventura
+                        individual e transporte de ida e volta.</p>
+                    <p class="text-muted small">Preencha o formulário de contato ao final da página para receber
+                        valores, datas disponíveis e cronograma completo em menos de 24 horas.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+                    <a href="#contato" class="btn btn-success" data-bs-dismiss="modal">Ir para Contato</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-4 mt-auto">
+        <div class="container">
+            <p class="mb-0">&copy; 2026 EcoPasso SoftHouse. Todos os direitos reservados.</p>
+            <small class="text-muted">Projetado com Bootstrap 5 nativo.</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
